@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Materi Bootstrap Lengkap</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+</head>
+
+<body class="p-4">
+
+    <h1 class="text-center fw-bold mb-5">Materi Bootstrap Lengkap</h1>
+
+    <!-- TYPOGRAPHY -->
+    <section class="mb-5">
+        <h2>Typography</h2>
+        <p class="fs-1">Font size besar (fs-1)</p>
+        <p class="fs-3">Font size sedang (fs-3)</p>
+        <p class="fst-italic">Teks miring</p>
+        <p class="fw-bold">Teks tebal</p>
+        <p class="text-decoration-underline">Teks underline</p>
+        <p class="text-uppercase">Uppercase text</p>
+
+        <!-- LINK STYLE -->
+        <h4 class="mt-4">Link Style</h4>
+        <a href="#" class="link-primary d-block">Link Primary</a>
+        <a href="#" class="link-danger d-block">Link Danger</a>
+        <a href="#" class="link-dark link-offset-2 link-underline-opacity-75-hover d-block">Link Custom Hover</a>
+
+        <!-- VERTICAL ALIGNMENT -->
+        <h4 class="mt-4">Vertical Alignment</h4>
+        <span class="align-top bg-secondary text-white p-1">Top</span>
+        <span class="align-middle bg-secondary text-white p-1">Middle</span>
+        <span class="align-bottom bg-secondary text-white p-1">Bottom</span>
+    </section>
+
+    <!-- COLOR & BACKGROUND -->
+    <section class="mb-5">
+        <h2>Color & Background</h2>
+        <p class="text-primary">Teks primary</p>
+        <p class="text-success">Teks success</p>
+        <p class="bg-warning p-2">Background warning</p>
+        <p class="bg-danger text-white p-2">Background danger</p>
+    </section>
+
+    <!-- VISIBILITY -->
+    <section class="mb-5">
+        <h2>Visibility</h2>
+        <p class="d-none d-md-block bg-info text-white p-2">Muncul hanya di ukuran md ke atas</p>
+        <p class="d-block d-md-none bg-secondary text-white p-2">Muncul hanya di ukuran kecil</p>
+    </section>
+
+    <!-- SHADOW -->
+    <section class="mb-5">
+        <h2>Shadow</h2>
+        <div class="shadow p-3 mb-2 bg-body rounded">Shadow normal</div>
+        <div class="shadow-sm p-3 mb-2 bg-body rounded">Shadow kecil</div>
+        <div class="shadow-lg p-3 mb-2 bg-body rounded">Shadow besar</div>
+        <div class="shadow-none border p-3 mb-2 rounded">Tanpa shadow</div>
+    </section>
+
+    <!-- GRID -->
+    <section class="mb-5">
+        <h2>Grid</h2>
+        <div class="row">
+            <div class="col-12 col-sm-6 col-md-4 bg-primary text-white p-3">Col 1</div>
+            <div class="col-12 col-sm-6 col-md-4 bg-success text-white p-3">Col 2</div>
+            <div class="col-12 col-sm-12 col-md-4 bg-warning p-3">Col 3</div>
+        </div>
+    </section>
+
+    <!-- TEXT UTILITIES -->
+    <section class="mb-5">
+        <h2>Text Utilities</h2>
+        <p class="text-center">Rata tengah</p>
+        <p class="text-end">Rata kanan</p>
+
+        <p class="text-wrap" style="max-width: 200px;">
+            Ini contoh text wrap agar teks panjang tidak keluar box.
+        </p>
+
+        <p class="text-break" style="max-width: 100px;">
+            KataSangatPanjangSekaliTanpaSpasiAkanBreakDenganClassTextBreak
+        </p>
+    </section>
+
+    <!-- SPACING -->
+    <section class="mb-5">
+        <h2>Spacing</h2>
+        <div class="p-3 bg-light border mb-2">Padding (p-3)</div>
+        <div class="pt-5 bg-light border mb-2">Padding top besar (pt-5)</div>
+        <div class="px-4 bg-light border mb-2">Padding kiri kanan (px-4)</div>
+        <div class="m-3 bg-light border mb-2">Margin (m-3)</div>
+        <div class="mx-auto bg-secondary text-white w-50 p-2">
+            Margin horizontal auto (mx-auto)
+        </div>
+    </section>
+
+    <!-- BORDER -->
+    <section class="mb-5">
+        <h2>Border</h2>
+        <div class="border p-3 mb-2">Border biasa</div>
+        <div class="border border-3 border-primary p-3 mb-2">Border tebal primary</div>
+        <div class="border border-danger border-top-0 border-start-0 p-3 mb-2">Border pilih sisi</div>
+        <div class="border rounded p-3 mb-2">Rounded</div>
+        <div class="rounded-circle border p-4 d-inline-block">Lingkaran</div>
+    </section>
+
+    <!-- SIZING -->
+    <section class="mb-5">
+        <h2>Sizing</h2>
+        <div class="w-25 bg-info text-white p-2 mb-2">Width 25%</div>
+        <div class="w-50 bg-success text-white p-2 mb-2">Width 50%</div>
+        <div class="w-75 bg-warning p-2 mb-2">Width 75%</div>
+        <div class="mw-100 bg-danger text-white p-2 mb-2">Max Width 100%</div>
+    </section>
+
+    <!-- OPACITY -->
+    <section class="mb-5">
+        <h2>Opacity</h2>
+        <div class="opacity-100 bg-primary text-white p-2 mb-2">100%</div>
+        <div class="opacity-75 bg-primary text-white p-2 mb-2">75%</div>
+        <div class="opacity-50 bg-primary text-white p-2 mb-2">50%</div>
+        <div class="opacity-25 bg-primary text-white p-2 mb-2">25%</div>
+    </section>
+
+    <!-- DISPLAY -->
+    <section class="mb-5">
+        <h2>Display</h2>
+        <div class="d-block bg-info p-2 mb-2">Block</div>
+        <div class="d-inline bg-warning p-2 mb-2">Inline</div>
+        <div class="d-inline-block bg-success text-white p-2 mb-2">Inline Block</div>
+    </section>
+
+    <!-- OVERFLOW -->
+    <section class="mb-5">
+        <h2>Overflow</h2>
+
+        <div class="border overflow-auto p-2 mb-2" style="height: 60px;">
+            Overflow auto — scroll jika penuh.
+        </div>
+
+        <div class="border overflow-hidden p-2 mb-2" style="height: 60px;">
+            Overflow hidden — bagian panjang tersembunyi.
+        </div>
+
+        <div class="border overflow-scroll p-2 mb-2" style="height: 60px;">
+            Overflow scroll — selalu ada scrollbar.
+        </div>
+    </section>
+
+    <!-- POSITION -->
+    <section class="mb-5">
+        <h2>Position</h2>
+
+        <div class="position-relative border p-4 mb-3" style="height: 120px;">
+            <div class="position-absolute z-1 bg-primary text-white p-2" style="top:20px; left:20px;">
+                z-1
+            </div>
+            <div class="position-absolute z-3 bg-danger text-white p-2" style="top:40px; left:40px;">
+                z-3 (di atas)
+            </div>
+        </div>
+
+        <div class="position-sticky top-0 bg-warning p-2">
+            Elemen Sticky (scroll untuk lihat)
+        </div>
+    </section>
+
+    <!-- INTERACTION -->
+    <section class="mb-5">
+        <h2>Interaction</h2>
+
+        <div class="user-select-none border p-2 mb-2">Tidak bisa select (user-select-none)</div>
+        <div class="user-select-all border p-2 mb-2">Klik lalu seluruh teks terseleksi</div>
+        <button class="btn btn-dark pe-none mb-2">Tidak bisa diklik (pointer-events-none)</button>
+    </section>
+
+    <!-- IMAGES -->
+    <section class="mb-5">
+        <h2>Images</h2>
+
+        <h4>Image Utilities</h4>
+        <img src="https://via.placeholder.com/150" class="img-fluid mb-2" alt="">
+        <img src="https://via.placeholder.com/150" class="img-thumbnail mb-2" alt="">
+        <img src="https://via.placeholder.com/150" class="rounded mb-2" alt="">
+
+        <h4 class="mt-4">Figure</h4>
+        <figure class="figure">
+            <img src="https://via.placeholder.com/200" class="figure-img img-fluid rounded" alt="">
+            <figcaption class="figure-caption">Contoh Figure Caption</figcaption>
+        </figure>
+
+        <h4 class="mt-4">Object Fit</h4>
+        <div style="width:200px; height:120px;" class="border mb-2">
+            <img src="https://via.placeholder.com/300" class="object-fit-cover w-100 h-100" />
+        </div>
+
+        <div style="width:200px; height:120px;" class="border mb-2">
+            <img src="https://via.placeholder.com/300" class="object-fit-contain w-100 h-100" />
+        </div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="mb-5">
+        <h2>Table</h2>
+        <table class="table table-striped table-hover table-bordered">
+            <thead class="table-dark">
+                <tr>
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Adit</td><td>10</td></tr>
+                <tr><td>2</td><td>Budi</td><td>11</td></tr>
+                <tr><td>3</td><td>Citra</td><td>12</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ICONS -->
+    <section class="mb-5">
+        <h2>Bootstrap Icons</h2>
+        <i class="bi bi-alarm fs-1"></i>
+        <i class="bi bi-person-circle fs-1"></i>
+        <i class="bi bi-house-fill fs-1"></i>
+    </section>
+
+    <!-- COLOR MODE -->
+    <section class="mb-5">
+        <h2>Color Mode</h2>
+        <button class="btn btn-dark me-2" onclick="setDark()">Dark Mode</button>
+        <button class="btn btn-light border" onclick="setLight()">Light Mode</button>
+    </section>
+
+    <script>
+        function setDark() { document.documentElement.setAttribute("data-bs-theme", "dark"); }
+        function setLight() { document.documentElement.setAttribute("data-bs-theme", "light"); }
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
